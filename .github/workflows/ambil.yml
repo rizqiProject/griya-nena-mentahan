@@ -12,7 +12,7 @@ jobs:
       - name: Download folder Google Drive
         run: |
           pip install -q gdown
-          gdown --folder "https://drive.google.com/drive/folders/1gXyPs8RRVB-NjyoFtZ7XOLJ8edv_Dous" -O mentahan --remaining-ok
+          gdown --folder "https://drive.google.com/drive/folders/1gXyPs8RRVB-NjyoFtZ7XOLJ8edv_Dous" -O mentahan
           find mentahan -type f -exec ls -la {} \;
       - name: Upload ke Release v1
         env:
